@@ -45,3 +45,18 @@ vim.keymap.set("n", "<leader>mr", "<cmd>CellularAutomaton make_it_rain<CR>");
 vim.keymap.set("n", "<leader><leader>", function()
     vim.cmd("so")
 end)
+
+local map = vim.keymap.set
+local opts = { noremap = true, silent = true }
+
+
+local map = vim.keymap.set
+local opts = { noremap = true, silent = true }
+
+-- Tab navigation
+map('n', 'tk', ':tabnext<CR>', opts)
+map('n', 'tj', ':tabprevious<CR>', opts)
+map('n', 'tq', ':tabclose<CR>', opts)
+map('n', 'tt', ':tabnew<CR>', opts)
+
+
